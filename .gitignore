@@ -1,0 +1,17 @@
+# 环境变量（含 API 密钥，切勿提交）
+.env
+
+# 用户通过设置界面保存的配置（含密钥）
+config.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 虚拟环境
+.venv/
+venv/
+# Skill 安装产物
+.agents/
+skills-lock.json
